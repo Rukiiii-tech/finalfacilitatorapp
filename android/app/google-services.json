@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "896556655663",
+    "project_id": "furrytails-bb67e",
+    "storage_bucket": "furrytails-bb67e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896556655663:android:95d2cf432d868bb04a12da",
+        "android_client_info": {
+          "package_name": "com.example.customerap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL8kfsMpNHkpLSofH9ZEFXbTUMbWWYUZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896556655663:android:33a73251d5bb2d1e4a12da",
+        "android_client_info": {
+          "package_name": "com.example.facilitator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL8kfsMpNHkpLSofH9ZEFXbTUMbWWYUZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896556655663:android:43c64de5729f155b4a12da",
+        "android_client_info": {
+          "package_name": "com.example.facilitator1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL8kfsMpNHkpLSofH9ZEFXbTUMbWWYUZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896556655663:android:d9cef27473812ceb4a12da",
+        "android_client_info": {
+          "package_name": "com.example.furry_tails"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL8kfsMpNHkpLSofH9ZEFXbTUMbWWYUZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
